@@ -1,4 +1,10 @@
-## Hi there 👋
+## 🛠 Skills
+
+- Python, C++, SQL  
+- AI/ML: TensorFlow, Keras, Scikit-Learn  
+- Web Dev: HTML, CSS, JavaScript  
+- Bug Bounty, Networking, Ethical Hacking  
+- Tools: Git, GitHub, VS Code, Jupyter
 
 <!--
 **GauravML56/GauravML56** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
